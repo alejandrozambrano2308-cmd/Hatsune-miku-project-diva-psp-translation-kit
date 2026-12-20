@@ -1,0 +1,22 @@
+# Game files / copyrighted assets (NEVER commit these)
+*.iso
+*.cso
+*.BIN
+*.bin
+*.afs
+*.AFS
+*.dsc
+*.at3
+*.pmf
+
+# Generated working/output directories
+work/
+out/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

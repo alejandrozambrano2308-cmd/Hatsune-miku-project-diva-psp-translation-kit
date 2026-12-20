@@ -1,0 +1,97 @@
+{
+  "description": "Optional extra fixed ASCII patches and NOW LOADING sprite animation remap for Project DIVA (ULJM05472 v1.01). Set enabled=true and translate `replacement` strings to activate.",
+  "fixed_patches": [
+    {
+      "id": "EXTRA_ATTENTION",
+      "enabled": false,
+      "offset": "0x36C50C",
+      "expected_hex": "81a120415454454e54494f4e2081a100",
+      "replacement": "■ NOTICE ■"
+    },
+    {
+      "id": "EXTRA_NOW_LOADING_1",
+      "enabled": false,
+      "offset": "0x356720",
+      "expected_hex": "4e4f57204c4f4144494e4700",
+      "replacement": "LOADING"
+    },
+    {
+      "id": "EXTRA_NOW_LOADING_2",
+      "enabled": false,
+      "offset": "0x36DCEC",
+      "expected_hex": "4e4f57204c4f4144494e4700",
+      "replacement": "LOADING"
+    },
+    {
+      "id": "EXTRA_GALLERY_PAGE",
+      "enabled": false,
+      "offset": "0x36E4B4",
+      "expected_hex": "50616765202020253264202f2025326400",
+      "replacement": "Page   %2d / %2d"
+    },
+    {
+      "id": "EXTRA_PAUSE_RESUME",
+      "enabled": false,
+      "offset": "0x323734",
+      "expected_hex": "524553554d450000",
+      "replacement": "RESUME"
+    },
+    {
+      "id": "EXTRA_PAUSE_RETRY_1",
+      "enabled": false,
+      "offset": "0x32373C",
+      "expected_hex": "5245545259000000",
+      "replacement": "RETRY"
+    },
+    {
+      "id": "EXTRA_PAUSE_RETURN_1",
+      "enabled": false,
+      "offset": "0x323744",
+      "expected_hex": "52455455524e0000",
+      "replacement": "RETURN"
+    },
+    {
+      "id": "EXTRA_PAUSE_RETRY_2",
+      "enabled": false,
+      "offset": "0x32D678",
+      "expected_hex": "5245545259000000",
+      "replacement": "RETRY"
+    },
+    {
+      "id": "EXTRA_PAUSE_RETURN_2",
+      "enabled": false,
+      "offset": "0x32D680",
+      "expected_hex": "52455455524e0000",
+      "replacement": "RETURN"
+    },
+    {
+      "id": "EXTRA_DIFF_EASY",
+      "enabled": false,
+      "offset": "0x321C90",
+      "expected_hex": "4541535900000000",
+      "replacement": "EASY"
+    },
+    {
+      "id": "EXTRA_DIFF_HARD",
+      "enabled": false,
+      "offset": "0x321CA0",
+      "expected_hex": "4841524400000000",
+      "replacement": "HARD"
+    },
+    {
+      "id": "EXTRA_DIFF_HARD_PREFIX",
+      "enabled": false,
+      "offset": "0x321EAC",
+      "expected_hex": "48415244202f2000",
+      "replacement": "HARD / "
+    }
+  ],
+  "loading_animation": {
+    "description": "10 bouncing letter slots in `0037_loading.png`. Original = NOWLOADING ([5,6,7,4,6,0,1,3,5,2]). Example below shows Spanish CARGANDO with slot 7 made transparent for the 2 unused slots.",
+    "enabled": false,
+    "x_offset": "0x36D874",
+    "idx_offset": "0x36D89C",
+    "x_positions": [350.0, 366.0, 382.0, 398.0, 414.0, 430.0, 446.0, 462.0, 462.0, 462.0],
+    "sprite_indices": [3, 0, 4, 2, 0, 5, 1, 6, 7, 7]
+  }
+}

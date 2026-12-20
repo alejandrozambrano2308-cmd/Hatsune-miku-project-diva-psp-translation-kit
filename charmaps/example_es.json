@@ -1,0 +1,7 @@
+{
+  "description": "Example single-byte custom glyph mapping for Spanish (ñ/Ñ) using unused half-width slots in font.txt line 1 (cols 30-31). Requires matching glyphs patched into font01.png and font12dot_01.png via `python cli.py patch-fonts-es`.",
+  "mappings": {
+    "ñ": "A1",
+    "Ñ": "A2"
+  }
+}
